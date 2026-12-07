@@ -171,7 +171,7 @@ importers:
         version: 2.4.0
       crisp-api:
         specifier: ^12.0.2
-        version: 12.0.3
+        version: 12.1.0
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -1149,8 +1149,8 @@ packages:
     resolution: {integrity: sha512-XWAtwJ6OHO+tj0EKCs0Y2UamnyOxseZWltU4x2U2wh8g4AigdjwvtUjvLP2tqkA/avxHEtzxNaqGq/YGNwckKg==}
     engines: {node: '>=18'}
 
-  crisp-api@12.0.3:
-    resolution: {integrity: sha512-qOtF2RTShGk7snMiWsfUbkHaSdfkSho7modAdlbJ3h3AQA1yLvxfvbQ15x2XR+lCuQVyJYEBmeajMI7SLcHciQ==}
+  crisp-api@12.1.0:
+    resolution: {integrity: sha512-Bdp1+uHgQzS4+CN19eS26XQ5Y1bsUyQXUk5IkeCkic4wL0K0JOPz3ik1KhOqrFZxVtUKOEj/7AwZmoCCAyd3cQ==}
     engines: {node: '>= 18.0.0'}
 
   cross-spawn@7.0.6:
@@ -2124,7 +2124,7 @@ snapshots:
 
   chai@6.3.0: {}
 
-  crisp-api@12.0.3:
+  crisp-api@12.1.0:
     dependencies:
       mitt: 3.0.1
       socket.io-client: 4.8.3
