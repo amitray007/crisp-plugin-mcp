@@ -50,13 +50,13 @@
   },
   "devDependencies": {
     "@modelcontextprotocol/client": "2.4.0",
-    "@types/node": "26.6.6",
-    "knip": "6.48.0",
-    "oxfmt": "0.79.0",
-    "oxlint": "1.94.0",
+    "@types/node": "26.6.11",
+    "knip": "6.49.0",
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0",
     "tsx": "4.23.15",
     "typescript": "7.0.2",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
   "engines": {
     "node": ">=22"
