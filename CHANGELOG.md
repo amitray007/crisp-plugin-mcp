@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/amitray007/crisp-plugin-mcp/compare/v0.1.2...v0.1.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump the runtime group with 2 updates ([#15](https://github.com/amitray007/crisp-plugin-mcp/issues/15)) ([028d75d](https://github.com/amitray007/crisp-plugin-mcp/commit/028d75dff6b3b439d65c8a47c6695202b67dd6b4))
+
 ## [0.1.2](https://github.com/amitray007/crisp-plugin-mcp/compare/v0.1.1...v0.1.2) (2026-11-20)
 
 
